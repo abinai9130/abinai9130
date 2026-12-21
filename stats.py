@@ -23,15 +23,62 @@ current = best = 0
 for day in days if days[-1] else days[:-1]:
     current = current + 1 if day else 0
     best = max(best, current)
-metrics = [('Non-fork repos', repos['totalCount']), ('Contributions', calendar['totalContributions']),
-           ('Current streak', current), ('Best streak', best)]
-svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 212" font-family="sans-serif" fill="#fff4ef">',
-       '<rect width="960" height="212" rx="16" fill="#291a32"/>',
-       '<text x="30" y="34" font-size="17">GitHub activity over the past year · Streaks in days</text>']
-for i, (label, value) in enumerate(metrics):
-    x = 30 + i * 235
-    svg.append(f'<text x="{x}" y="95" font-size="42" font-weight="bold" fill="#ffa8c6">{value}</text>')
-    svg.append(f'<text x="{x}" y="126" font-size="20">{label}</text>')
-summary = '  ·  '.join(f'{escape(name)} ({count})' for name, count in languages.most_common(5))
-svg.append(f'<text x="30" y="181" font-size="18" fill="#ffd3e2">Primary languages by repo — {summary}</text></svg>')
-Path('stats.svg').write_text('\n'.join(svg))
+
+palette = ['#ff9cb9', '#c2a6ff', '#ffcca4', '#92d6d3', '#e5d7ed']
+rows = languages.most_common()
+if len(rows) > 5:
+    rows = rows[:4] + [('Other', sum(n for _, n in rows[4:]))]
+
+def label(x, y, value, size=18, color='#f4e4ef', font='sans-serif', anchor='start'):
+    return (f'<text x="{x}" y="{y}" font-family="{font}" font-size="{size}" '
+            f'fill="{color}" text-anchor="{anchor}">{escape(str(value))}</text>')
+
+def panel(x, y, title, subtitle):
+    return [
+        f'<g transform="translate({x} {y})">',
+        '<rect x="1" y="1" width="468" height="298" rx="22" fill="url(#plum)" stroke="#603954"/>',
+        label(30, 47, title, 31, '#fff0ee', 'Georgia,serif'),
+        label(30, 76, subtitle, 17, '#dcbcd1'),
+        '<path stroke="#62435f" d="M30 96H440"/>',
+        '<use href="#bloom" transform="translate(426 40)"/>'
+    ]
+
+def render(mobile):
+    width, height = (470, 620) if mobile else (960, 300)
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           '<defs><linearGradient id="plum" x2="1" y2=".7"><stop stop-color="#361f39"/>'
+           '<stop offset="1" stop-color="#1c1629"/></linearGradient><g id="bloom" fill="#ffaaca">']
+    for angle in range(0, 360, 72):
+        svg.append(f'<path transform="rotate({angle})" d="M0 0Q-10-9-3-14L0-11 3-14Q10-9 0 0"/>')
+    svg.append('</g></defs>')
+    svg += panel(0, 0, 'GitHub activity', 'Past 12 months')
+    metrics = [('Contributions', calendar['totalContributions']),
+               ('Active days', sum(d > 0 for d in days)),
+               ('Current streak', current), ('Longest streak', best)]
+    for i, (name, value) in enumerate(metrics):
+        x, y = 30 + (i % 2) * 219, 154 + (i // 2) * 89
+        svg.append(label(x, y, value, 42, '#ffb1c9', 'Georgia,serif'))
+        if i >= 2:
+            svg.append(label(x + len(str(value))*24 + 6, y, 'day' if value == 1 else 'days', 17, '#ffb1c9'))
+        svg.append(label(x, y + 27, name))
+    svg.append('</g>')
+    x, y = (0, 320) if mobile else (490, 0)
+    svg += panel(x, y, 'Primary languages', 'Public repositories excluding forks')
+    total = sum(languages.values())
+    offset = 0
+    for i, (name, count) in enumerate(rows):
+        color = palette[i]
+        share = count / total * 100
+        svg.append(f'<circle cx="116" cy="196" r="65" fill="none" stroke="{color}" stroke-width="17" '
+                   f'pathLength="100" stroke-dasharray="{share} 100" stroke-dashoffset="{-offset}" transform="rotate(-90 116 196)"/>')
+        offset += share
+        baseline = 203 + (i - (len(rows)-1)/2)*35
+        svg.append(f'<circle cx="228" cy="{baseline-6}" r="5" fill="{color}"/>')
+        svg.append(label(244, baseline, name, min(18, 240/len(name))))
+        svg.append(label(438, baseline, count, 19, color, anchor='end'))
+    svg.append(label(116, 199, total, 38, '#fff0ee', 'Georgia,serif', 'middle'))
+    svg.append(label(116, 222, 'repos', 16, '#dcbcd1', anchor='middle'))
+    return '\n'.join(svg + ['</g></svg>'])
+
+for mobile, filename in [(False, 'sakura-activity.svg'), (True, 'sakura-mobile.svg')]:
+    Path(filename).write_text(render(mobile))

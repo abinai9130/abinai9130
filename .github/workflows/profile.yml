@@ -23,7 +23,7 @@ jobs:
           outputs: |
             dist/snake.svg?color_snake=%238e2356&color_dots=%23f9eaf1,%23ffc9da,%23f895b9,%23d85589,%23942659
             dist/snake-dark.svg?palette=github-dark&color_snake=%23ffdfac&color_dots=%2334253f,%23743c62,%23c55b8a,%23f894b9,%23ffd4df
-      - run: cp stats.svg dist/
+      - run: cp sakura-activity.svg sakura-mobile.svg dist/
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ github.token }}

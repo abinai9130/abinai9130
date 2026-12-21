@@ -1,24 +1,31 @@
-![Abinai Natraj • Web development and games](banner.svg)
+![Abinai Natraj • Computational imaging](sakura.svg)
 
-I build interactive websites and games. I like working on the small details that make an interface feel natural, like keeping a café order intact when you refresh the page.
+I explore how cameras and neural networks can work together to reconstruct images. My current focus is **event-based vision**, where a sensor records changes in brightness instead of capturing a full frame at regular intervals.
 
-![JavaScript, HTML, CSS, Java, Python and Git](https://skillicons.dev/icons?i=js,html,css,java,python,git&theme=dark)
+## Featured research · [Neuromorphic Encryption](https://github.com/abinai9130/neuromorphic-encryption)
 
-### 🌸 Selected projects
+**How much of an image can a neural network reconstruct from the changing pattern of scattered light?**
 
-| Project | What you can do |
-| --- | --- |
-| [Beverage Empire](https://github.com/abinai9130/Beverage-Empire) | Browse the café menu, adjust drink quantities and see the discounted total. |
-| [Movie Seat Booking](https://github.com/abinai9130/Movie-seat-booking) | Pick seats for a movie in the browser. |
-| [Breakout Ball Game](https://github.com/abinai9130/Breakout-Ball-Game) | Play a brick-breaking game built in Java. |
+In my Python implementation, I simulate light scattering to create a grainy pattern called speckle. A simulated event camera tracks changes in that pattern. I then train a U-Net in PyTorch to reconstruct the original image from the correlations between those events.
 
-### 🌸 GitHub activity
+The project implements a method published by [Zhu et al. in *Advanced Photonics Nexus* (2024)](https://doi.org/10.1117/1.APN.3.5.056002).
 
-![Public project statistics and contribution streaks](https://raw.githubusercontent.com/abinai9130/abinai9130/output/stats.svg)
+[Explore the code](https://github.com/abinai9130/neuromorphic-encryption) · [View the demo script](https://github.com/abinai9130/neuromorphic-encryption/blob/main/demo.py) · [Browse tests](https://github.com/abinai9130/neuromorphic-encryption/tree/main/tests)
+
+---
+
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/abinai9130/abinai9130/output/sakura-mobile.svg">
+  <img width="100%" alt="GitHub activity over the past year and primary languages of public non-fork repositories" src="https://raw.githubusercontent.com/abinai9130/abinai9130/output/sakura-activity.svg">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abinai9130/abinai9130/output/snake-dark.svg">
   <img alt="Snake following my GitHub contributions" src="https://raw.githubusercontent.com/abinai9130/abinai9130/output/snake.svg">
 </picture>
+
+### Other projects
+
+[Beverage Empire](https://github.com/abinai9130/Beverage-Empire) · [Movie Seat Booking](https://github.com/abinai9130/Movie-seat-booking) · [Breakout Ball Game](https://github.com/abinai9130/Breakout-Ball-Game)
 
 [Browse all repositories](https://github.com/abinai9130?tab=repositories) · ![Profile views](https://komarev.com/ghpvc/?username=abinai9130&color=b43f70&style=flat)
