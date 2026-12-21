@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300">
+<defs><linearGradient id="plum" x2="1" y2=".7"><stop stop-color="#361f39"/><stop offset="1" stop-color="#1c1629"/></linearGradient><g id="bloom" fill="#ffaaca">
+<path transform="rotate(0)" d="M0 0Q-10-9-3-14L0-11 3-14Q10-9 0 0"/>
+<path transform="rotate(72)" d="M0 0Q-10-9-3-14L0-11 3-14Q10-9 0 0"/>
+<path transform="rotate(144)" d="M0 0Q-10-9-3-14L0-11 3-14Q10-9 0 0"/>
+<path transform="rotate(216)" d="M0 0Q-10-9-3-14L0-11 3-14Q10-9 0 0"/>
+<path transform="rotate(288)" d="M0 0Q-10-9-3-14L0-11 3-14Q10-9 0 0"/>
+</g></defs>
+<g transform="translate(0 0)">
+<rect x="1" y="1" width="468" height="298" rx="22" fill="url(#plum)" stroke="#603954"/>
+<text x="30" y="47" font-family="Georgia,serif" font-size="31" fill="#fff0ee" text-anchor="start">GitHub activity</text>
+<text x="30" y="76" font-family="sans-serif" font-size="17" fill="#dcbcd1" text-anchor="start">Past 12 months</text>
+<path stroke="#62435f" d="M30 96H440"/>
+<use href="#bloom" transform="translate(426 40)"/>
+<text x="30" y="154" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">12</text>
+<text x="30" y="181" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Contributions</text>
+<text x="249" y="154" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">2</text>
+<text x="249" y="181" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Active days</text>
+<text x="30" y="243" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">1</text>
+<text x="60" y="243" font-family="sans-serif" font-size="17" fill="#ffb1c9" text-anchor="start">day</text>
+<text x="30" y="270" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Current streak</text>
+<text x="249" y="243" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">1</text>
+<text x="279" y="243" font-family="sans-serif" font-size="17" fill="#ffb1c9" text-anchor="start">day</text>
+<text x="249" y="270" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Longest streak</text>
+</g>
+<g transform="translate(490 0)">
+<rect x="1" y="1" width="468" height="298" rx="22" fill="url(#plum)" stroke="#603954"/>
+<text x="30" y="47" font-family="Georgia,serif" font-size="31" fill="#fff0ee" text-anchor="start">Primary languages</text>
+<text x="30" y="76" font-family="sans-serif" font-size="17" fill="#dcbcd1" text-anchor="start">Public repositories excluding forks</text>
+<path stroke="#62435f" d="M30 96H440"/>
+<use href="#bloom" transform="translate(426 40)"/>
+<circle cx="116" cy="196" r="65" fill="none" stroke="#ff9cb9" stroke-width="17" pathLength="100" stroke-dasharray="28.57142857142857 100" stroke-dashoffset="0" transform="rotate(-90 116 196)"/>
+<circle cx="228" cy="144.5" r="5" fill="#ff9cb9"/>
+<text x="244" y="150.5" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">JavaScript</text>
+<text x="438" y="150.5" font-family="sans-serif" font-size="19" fill="#ff9cb9" text-anchor="end">2</text>
+<circle cx="116" cy="196" r="65" fill="none" stroke="#c2a6ff" stroke-width="17" pathLength="100" stroke-dasharray="28.57142857142857 100" stroke-dashoffset="-28.57142857142857" transform="rotate(-90 116 196)"/>
+<circle cx="228" cy="179.5" r="5" fill="#c2a6ff"/>
+<text x="244" y="185.5" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Java</text>
+<text x="438" y="185.5" font-family="sans-serif" font-size="19" fill="#c2a6ff" text-anchor="end">2</text>
+<circle cx="116" cy="196" r="65" fill="none" stroke="#ffcca4" stroke-width="17" pathLength="100" stroke-dasharray="28.57142857142857 100" stroke-dashoffset="-57.14285714285714" transform="rotate(-90 116 196)"/>
+<circle cx="228" cy="214.5" r="5" fill="#ffcca4"/>
+<text x="244" y="220.5" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Python</text>
+<text x="438" y="220.5" font-family="sans-serif" font-size="19" fill="#ffcca4" text-anchor="end">2</text>
+<circle cx="116" cy="196" r="65" fill="none" stroke="#92d6d3" stroke-width="17" pathLength="100" stroke-dasharray="14.285714285714285 100" stroke-dashoffset="-85.71428571428571" transform="rotate(-90 116 196)"/>
+<circle cx="228" cy="249.5" r="5" fill="#92d6d3"/>
+<text x="244" y="255.5" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">HTML</text>
+<text x="438" y="255.5" font-family="sans-serif" font-size="19" fill="#92d6d3" text-anchor="end">1</text>
+<text x="116" y="199" font-family="Georgia,serif" font-size="38" fill="#fff0ee" text-anchor="middle">7</text>
+<text x="116" y="222" font-family="sans-serif" font-size="16" fill="#dcbcd1" text-anchor="middle">repos</text>
+</g></svg>
