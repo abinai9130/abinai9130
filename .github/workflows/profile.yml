@@ -1,0 +1,31 @@
+name: Refresh profile
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 stats.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: abinai9130
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
+      - run: cp stats.svg dist/
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ github.token }}
+          publish_branch: output
+          publish_dir: ./dist

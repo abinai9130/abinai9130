@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1628"/><stop offset="1" stop-color="#143744"/></linearGradient>
+<clipPath id="typing"><rect width="530" height="200"><animate attributeName="width" values="0;530;530" keyTimes="0;.45;1" dur="5s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<rect width="960" height="210" rx="20" fill="url(#bg)"/>
+<g transform="translate(46 0)" font-family="monospace" fill="#73efcd">
+<text y="52" font-size="18" letter-spacing="3">@abinai9130</text>
+<text y="120" font-size="58" font-family="sans-serif" font-weight="bold" fill="#f6fbff">Abinai Natraj</text>
+<text y="168" font-size="23" clip-path="url(#typing)">Web development / Games</text>
+</g>
+<g fill="none" stroke="#73efcd" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M704 74l-39 32 39 32m117-64 39 32-39 32"/><path stroke="#ffb87c" d="M779 51l-34 110"/>
+</g></svg>
