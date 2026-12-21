@@ -1,14 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270">
+<title>Abinai Natraj • Cherry blossoms over Mount Fuji at dusk</title>
 <defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1628"/><stop offset="1" stop-color="#143744"/></linearGradient>
-<clipPath id="typing"><rect width="530" height="200"><animate attributeName="width" values="0;530;530" keyTimes="0;.45;1" dur="5s" repeatCount="indefinite"/></rect></clipPath>
-</defs>
-<rect width="960" height="210" rx="20" fill="url(#bg)"/>
-<g transform="translate(46 0)" font-family="monospace" fill="#73efcd">
-<text y="52" font-size="18" letter-spacing="3">@abinai9130</text>
-<text y="120" font-size="58" font-family="sans-serif" font-weight="bold" fill="#f6fbff">Abinai Natraj</text>
-<text y="168" font-size="23" clip-path="url(#typing)">Web development / Games</text>
+<linearGradient id="sky" x2="0" y2="1">
+<stop stop-color="#30203f"/><stop offset=".64" stop-color="#ac5f82"/><stop offset="1" stop-color="#ffc4ad"/>
+</linearGradient>
+<linearGradient id="shade"><stop stop-color="#241630"/><stop offset=".46" stop-color="#281734" stop-opacity=".83"/><stop offset=".72" stop-color="#381738" stop-opacity="0"/></linearGradient>
+<path id="petal" d="M0 0Q-10-8-3-14L0-11 3-14Q10-8 0 0" fill="currentColor"/>
+<g id="flower">
+<use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/>
+<circle r="3.4" fill="#e85080"/><circle r="1.6" fill="#ffdf9d"/>
 </g>
-<g fill="none" stroke="#73efcd" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
-<path d="M704 74l-39 32 39 32m117-64 39 32-39 32"/><path stroke="#ffb87c" d="M779 51l-34 110"/>
-</g></svg>
+<g id="spray">
+<use href="#flower" color="#ff92b2" transform="translate(-15 6) scale(.83)"/>
+<use href="#flower" color="#ffd4df" transform="translate(10 -9) rotate(31)"/>
+<use href="#flower" color="#ffb6cc" transform="translate(3 11) rotate(12) scale(.74)"/>
+<use href="#flower" color="#fff0eb" transform="translate(-6 -4) scale(.7)"/>
+</g>
+<clipPath id="frame"><rect width="960" height="270" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="270" fill="url(#sky)"/>
+<circle cx="689" cy="136" r="65" fill="#ffdfcb"/>
+<path fill="#674265" d="M395 244Q517 217 604 132L638 132Q730 218 895 244Z"/>
+<path fill="#ffe4ea" d="M558 172L604 132H638L688 172 650 155 655 165 632 151 620 168 615 153 580 173 591 157Z"/>
+<path fill="#442947" d="M0 238L465 190 568 224 663 199 729 218 902 166 960 179V270H0Z"/>
+<path fill="#281932" d="M0 256Q353 196 585 241T960 192V270H0Z"/>
+<rect width="960" height="270" fill="url(#shade)"/>
+<path fill="#27142c" d="M970 6L897 49 799 31 720 35 645 8 709 40 617 65 733 43 800 42 885 58 832 98 779 106 831 105 787 148 852 99 910 60 970 31Z"/>
+<use href="#spray" transform="translate(952 23) rotate(54) scale(1.09)"/>
+<use href="#spray" transform="translate(924 34) rotate(333) scale(1.02)"/>
+<use href="#spray" transform="translate(885 54) rotate(126) scale(0.82)"/>
+<use href="#spray" transform="translate(864 40) rotate(130) scale(0.83)"/>
+<use href="#spray" transform="translate(831 46) rotate(37) scale(1.13)"/>
+<use href="#spray" transform="translate(802 31) rotate(155) scale(0.97)"/>
+<use href="#spray" transform="translate(774 43) rotate(203) scale(0.92)"/>
+<use href="#spray" transform="translate(739 31) rotate(60) scale(0.81)"/>
+<use href="#spray" transform="translate(715 42) rotate(161) scale(0.89)"/>
+<use href="#spray" transform="translate(688 23) rotate(133) scale(0.89)"/>
+<use href="#spray" transform="translate(649 11) rotate(323) scale(1.11)"/>
+<use href="#spray" transform="translate(660 60) rotate(76) scale(0.73)"/>
+<use href="#spray" transform="translate(618 67) rotate(340) scale(1.13)"/>
+<use href="#spray" transform="translate(846 94) rotate(84) scale(0.61)"/>
+<use href="#spray" transform="translate(811 103) rotate(35) scale(0.70)"/>
+<use href="#spray" transform="translate(788 145) rotate(172) scale(0.62)"/>
+<use href="#spray" transform="translate(934 76) rotate(140) scale(0.76)"/>
+<use href="#spray" transform="translate(957 100) rotate(195) scale(0.92)"/>
+<use href="#spray" transform="translate(32 0) rotate(224) scale(1.32)"/>
+<use href="#spray" transform="translate(0 22) rotate(48) scale(1.30)"/>
+<use href="#spray" transform="translate(77 0) rotate(351) scale(1.31)"/>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="877 -15;812 123;829 290" dur="10s" begin="-0.0s" repeatCount="indefinite"/><use href="#petal" transform="rotate(0) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="601 -15;536 123;553 290" dur="15s" begin="-1.7s" repeatCount="indefinite"/><use href="#petal" transform="rotate(43) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="703 -15;638 123;655 290" dur="12s" begin="-3.4s" repeatCount="indefinite"/><use href="#petal" transform="rotate(86) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="968 -15;903 123;920 290" dur="11s" begin="-5.1s" repeatCount="indefinite"/><use href="#petal" transform="rotate(129) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="1001 -15;936 123;953 290" dur="12s" begin="-6.8s" repeatCount="indefinite"/><use href="#petal" transform="rotate(172) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="1017 -15;952 123;969 290" dur="12s" begin="-8.5s" repeatCount="indefinite"/><use href="#petal" transform="rotate(215) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="609 -15;544 123;561 290" dur="9s" begin="-10.2s" repeatCount="indefinite"/><use href="#petal" transform="rotate(258) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="596 -15;531 123;548 290" dur="12s" begin="-11.9s" repeatCount="indefinite"/><use href="#petal" transform="rotate(301) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="792 -15;727 123;744 290" dur="9s" begin="-13.6s" repeatCount="indefinite"/><use href="#petal" transform="rotate(344) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="533 -15;468 123;485 290" dur="10s" begin="-15.299999999999999s" repeatCount="indefinite"/><use href="#petal" transform="rotate(387) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="926 -15;861 123;878 290" dur="9s" begin="-17.0s" repeatCount="indefinite"/><use href="#petal" transform="rotate(430) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="600 -15;535 123;552 290" dur="14s" begin="-18.7s" repeatCount="indefinite"/><use href="#petal" transform="rotate(473) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="996 -15;931 123;948 290" dur="10s" begin="-20.4s" repeatCount="indefinite"/><use href="#petal" transform="rotate(516) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="900 -15;835 123;852 290" dur="15s" begin="-22.099999999999998s" repeatCount="indefinite"/><use href="#petal" transform="rotate(559) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="821 -15;756 123;773 290" dur="15s" begin="-23.8s" repeatCount="indefinite"/><use href="#petal" transform="rotate(602) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="975 -15;910 123;927 290" dur="14s" begin="-25.5s" repeatCount="indefinite"/><use href="#petal" transform="rotate(645) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="932 -15;867 123;884 290" dur="9s" begin="-27.2s" repeatCount="indefinite"/><use href="#petal" transform="rotate(688) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="767 -15;702 123;719 290" dur="15s" begin="-28.9s" repeatCount="indefinite"/><use href="#petal" transform="rotate(731) scale(.48)"/></g>
+<g color="#ffc6da"><animateTransform attributeName="transform" type="translate" values="908 -15;843 123;860 290" dur="11s" begin="-30.599999999999998s" repeatCount="indefinite"/><use href="#petal" transform="rotate(774) scale(.48)"/></g>
+<g transform="translate(53 0)">
+<text y="83" font-family="monospace" font-size="18" letter-spacing="3" fill="#ffa8c6">@abinai9130</text>
+<text y="155" font-family="Georgia,serif" font-size="68" fill="#fff4ef">Abinai Natraj</text>
+<text y="203" font-family="sans-serif" font-size="22" letter-spacing="2" fill="#ffd3e2">Web development  ·  Games</text>
+</g></g></svg>

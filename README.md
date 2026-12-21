@@ -4,7 +4,7 @@ I build interactive websites and games. I like working on the small details that
 
 ![JavaScript, HTML, CSS, Java, Python and Git](https://skillicons.dev/icons?i=js,html,css,java,python,git&theme=dark)
 
-### Selected projects
+### 🌸 Selected projects
 
 | Project | What you can do |
 | --- | --- |
@@ -12,7 +12,7 @@ I build interactive websites and games. I like working on the small details that
 | [Movie Seat Booking](https://github.com/abinai9130/Movie-seat-booking) | Pick seats for a movie in the browser. |
 | [Breakout Ball Game](https://github.com/abinai9130/Breakout-Ball-Game) | Play a brick-breaking game built in Java. |
 
-### GitHub activity
+### 🌸 GitHub activity
 
 ![Public project statistics and contribution streaks](https://raw.githubusercontent.com/abinai9130/abinai9130/output/stats.svg)
 
@@ -21,4 +21,4 @@ I build interactive websites and games. I like working on the small details that
   <img alt="Snake following my GitHub contributions" src="https://raw.githubusercontent.com/abinai9130/abinai9130/output/snake.svg">
 </picture>
 
-[Browse all repositories](https://github.com/abinai9130?tab=repositories) · ![Profile views](https://komarev.com/ghpvc/?username=abinai9130&color=14675e&style=flat)
+[Browse all repositories](https://github.com/abinai9130?tab=repositories) · ![Profile views](https://komarev.com/ghpvc/?username=abinai9130&color=b43f70&style=flat)
