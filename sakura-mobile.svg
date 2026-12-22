@@ -13,7 +13,7 @@
 <text x="30" y="76" font-family="sans-serif" font-size="17" fill="#dcbcd1" text-anchor="start">Past 12 months</text>
 <path stroke="#62435f" d="M30 96H440"/>
 <use href="#bloom" transform="translate(426 40)"/>
-<text x="30" y="154" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">20</text>
+<text x="30" y="154" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">21</text>
 <text x="30" y="181" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Contributions</text>
 <text x="249" y="154" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">3</text>
 <text x="249" y="181" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Active days</text>
@@ -26,8 +26,46 @@
 </g>
 <g transform="translate(0 320)">
 <rect x="1" y="1" width="468" height="298" rx="22" fill="url(#plum)" stroke="#603954"/>
-<text x="30" y="47" font-family="Georgia,serif" font-size="31" fill="#fff0ee" text-anchor="start">Primary languages</text>
-<text x="30" y="76" font-family="sans-serif" font-size="17" fill="#dcbcd1" text-anchor="start">Public non-forks with a detected language</text>
+<text x="30" y="47" font-family="Georgia,serif" font-size="31" fill="#fff0ee" text-anchor="start">Tech stack</text>
+<text x="30" y="76" font-family="sans-serif" font-size="17" fill="#dcbcd1" text-anchor="start">AI, scientific computing and imaging</text>
+<path stroke="#62435f" d="M30 96H440"/>
+<use href="#bloom" transform="translate(426 40)"/>
+<rect x="30" y="109" width="3" height="35" rx="1.5" fill="#ff9cb9"/>
+<text x="46" y="121" font-family="sans-serif" font-size="13" fill="#ff9cb9" text-anchor="start">DEEP LEARNING</text>
+<text x="46" y="143" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">PyTorch · TensorFlow · U-Net</text>
+<rect x="30" y="155" width="3" height="35" rx="1.5" fill="#c2a6ff"/>
+<text x="46" y="167" font-family="sans-serif" font-size="13" fill="#c2a6ff" text-anchor="start">SCIENTIFIC PYTHON</text>
+<text x="46" y="189" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">NumPy · SciPy · Matplotlib</text>
+<rect x="30" y="201" width="3" height="35" rx="1.5" fill="#ffcca4"/>
+<text x="46" y="213" font-family="sans-serif" font-size="13" fill="#ffcca4" text-anchor="start">IMAGE PROCESSING</text>
+<text x="46" y="235" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">scikit-image · Pillow</text>
+<rect x="30" y="247" width="3" height="35" rx="1.5" fill="#92d6d3"/>
+<text x="46" y="259" font-family="sans-serif" font-size="13" fill="#92d6d3" text-anchor="start">RESEARCH</text>
+<text x="46" y="281" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Event-based vision · Speckle imaging</text>
+</g>
+<g transform="translate(0 640)">
+<rect x="1" y="1" width="468" height="298" rx="22" fill="url(#plum)" stroke="#603954"/>
+<text x="30" y="47" font-family="Georgia,serif" font-size="31" fill="#fff0ee" text-anchor="start">Development &amp; tools</text>
+<text x="30" y="76" font-family="sans-serif" font-size="17" fill="#dcbcd1" text-anchor="start">Languages, interfaces and automation</text>
+<path stroke="#62435f" d="M30 96H440"/>
+<use href="#bloom" transform="translate(426 40)"/>
+<rect x="30" y="109" width="3" height="35" rx="1.5" fill="#ff9cb9"/>
+<text x="46" y="121" font-family="sans-serif" font-size="13" fill="#ff9cb9" text-anchor="start">LANGUAGES</text>
+<text x="46" y="143" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Python · Java · JavaScript</text>
+<rect x="30" y="155" width="3" height="35" rx="1.5" fill="#c2a6ff"/>
+<text x="46" y="167" font-family="sans-serif" font-size="13" fill="#c2a6ff" text-anchor="start">WEB</text>
+<text x="46" y="189" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">HTML · CSS · Web Storage API</text>
+<rect x="30" y="201" width="3" height="35" rx="1.5" fill="#ffcca4"/>
+<text x="46" y="213" font-family="sans-serif" font-size="13" fill="#ffcca4" text-anchor="start">UI LIBRARIES</text>
+<text x="46" y="235" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Swiper · ScrollReveal</text>
+<rect x="30" y="247" width="3" height="35" rx="1.5" fill="#92d6d3"/>
+<text x="46" y="259" font-family="sans-serif" font-size="13" fill="#92d6d3" text-anchor="start">WORKFLOW</text>
+<text x="46" y="281" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Git · GitHub Actions · Bash · unittest</text>
+</g>
+<g transform="translate(0 960)">
+<rect x="1" y="1" width="468" height="298" rx="22" fill="url(#plum)" stroke="#603954"/>
+<text x="30" y="47" font-family="Georgia,serif" font-size="31" fill="#fff0ee" text-anchor="start">Repository languages</text>
+<text x="30" y="76" font-family="sans-serif" font-size="17" fill="#dcbcd1" text-anchor="start">Public non-forks by primary language</text>
 <path stroke="#62435f" d="M30 96H440"/>
 <use href="#bloom" transform="translate(426 40)"/>
 <circle cx="116" cy="196" r="65" fill="none" stroke="#ff9cb9" stroke-width="17" pathLength="100" stroke-dasharray="28.57142857142857 100" stroke-dashoffset="0" transform="rotate(-90 116 196)"/>
@@ -48,43 +86,5 @@
 <text x="438" y="255.5" font-family="sans-serif" font-size="19" fill="#92d6d3" text-anchor="end">1</text>
 <text x="116" y="199" font-family="Georgia,serif" font-size="38" fill="#fff0ee" text-anchor="middle">7</text>
 <text x="116" y="222" font-family="sans-serif" font-size="16" fill="#dcbcd1" text-anchor="middle">repos</text>
-</g>
-<g transform="translate(0 640)">
-<rect x="1" y="1" width="468" height="298" rx="22" fill="url(#plum)" stroke="#603954"/>
-<text x="30" y="47" font-family="Georgia,serif" font-size="31" fill="#fff0ee" text-anchor="start">AI &amp; imaging</text>
-<text x="30" y="76" font-family="sans-serif" font-size="17" fill="#dcbcd1" text-anchor="start">Computational imaging and machine learning</text>
-<path stroke="#62435f" d="M30 96H440"/>
-<use href="#bloom" transform="translate(426 40)"/>
-<rect x="30" y="109" width="3" height="35" rx="1.5" fill="#ff9cb9"/>
-<text x="46" y="121" font-family="sans-serif" font-size="13" fill="#ff9cb9" text-anchor="start">DEEP LEARNING</text>
-<text x="46" y="143" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">PyTorch · TensorFlow · U-Net</text>
-<rect x="30" y="155" width="3" height="35" rx="1.5" fill="#c2a6ff"/>
-<text x="46" y="167" font-family="sans-serif" font-size="13" fill="#c2a6ff" text-anchor="start">SCIENTIFIC PYTHON</text>
-<text x="46" y="189" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">NumPy · SciPy · Matplotlib</text>
-<rect x="30" y="201" width="3" height="35" rx="1.5" fill="#ffcca4"/>
-<text x="46" y="213" font-family="sans-serif" font-size="13" fill="#ffcca4" text-anchor="start">IMAGE PROCESSING</text>
-<text x="46" y="235" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">scikit-image · Pillow</text>
-<rect x="30" y="247" width="3" height="35" rx="1.5" fill="#92d6d3"/>
-<text x="46" y="259" font-family="sans-serif" font-size="13" fill="#92d6d3" text-anchor="start">RESEARCH</text>
-<text x="46" y="281" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Event-based vision · Speckle imaging</text>
-</g>
-<g transform="translate(0 960)">
-<rect x="1" y="1" width="468" height="298" rx="22" fill="url(#plum)" stroke="#603954"/>
-<text x="30" y="47" font-family="Georgia,serif" font-size="31" fill="#fff0ee" text-anchor="start">Development &amp; tools</text>
-<text x="30" y="76" font-family="sans-serif" font-size="17" fill="#dcbcd1" text-anchor="start">Languages, interfaces and automation</text>
-<path stroke="#62435f" d="M30 96H440"/>
-<use href="#bloom" transform="translate(426 40)"/>
-<rect x="30" y="109" width="3" height="35" rx="1.5" fill="#ff9cb9"/>
-<text x="46" y="121" font-family="sans-serif" font-size="13" fill="#ff9cb9" text-anchor="start">LANGUAGES</text>
-<text x="46" y="143" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Python · Java · JavaScript</text>
-<rect x="30" y="155" width="3" height="35" rx="1.5" fill="#c2a6ff"/>
-<text x="46" y="167" font-family="sans-serif" font-size="13" fill="#c2a6ff" text-anchor="start">WEB</text>
-<text x="46" y="189" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">HTML · CSS · Web Storage API</text>
-<rect x="30" y="201" width="3" height="35" rx="1.5" fill="#ffcca4"/>
-<text x="46" y="213" font-family="sans-serif" font-size="13" fill="#ffcca4" text-anchor="start">UI LIBRARIES</text>
-<text x="46" y="235" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Swiper · ScrollReveal</text>
-<rect x="30" y="247" width="3" height="35" rx="1.5" fill="#92d6d3"/>
-<text x="46" y="259" font-family="sans-serif" font-size="13" fill="#92d6d3" text-anchor="start">WORKFLOW</text>
-<text x="46" y="281" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Git · GitHub Actions · Bash · unittest</text>
 </g>
 </svg>
