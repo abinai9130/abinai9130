@@ -12,15 +12,15 @@
 <text x="30" y="76" font-family="sans-serif" font-size="17" fill="#dcbcd1" text-anchor="start">Past 12 months</text>
 <path stroke="#62435f" d="M30 96H440"/>
 <use href="#bloom" transform="translate(426 40)"/>
-<text x="30" y="154" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">12</text>
+<text x="30" y="154" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">15</text>
 <text x="30" y="181" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Contributions</text>
-<text x="249" y="154" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">2</text>
+<text x="249" y="154" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">3</text>
 <text x="249" y="181" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Active days</text>
-<text x="30" y="243" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">1</text>
-<text x="60" y="243" font-family="sans-serif" font-size="17" fill="#ffb1c9" text-anchor="start">day</text>
+<text x="30" y="243" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">2</text>
+<text x="60" y="243" font-family="sans-serif" font-size="17" fill="#ffb1c9" text-anchor="start">days</text>
 <text x="30" y="270" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Current streak</text>
-<text x="249" y="243" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">1</text>
-<text x="279" y="243" font-family="sans-serif" font-size="17" fill="#ffb1c9" text-anchor="start">day</text>
+<text x="249" y="243" font-family="Georgia,serif" font-size="42" fill="#ffb1c9" text-anchor="start">2</text>
+<text x="279" y="243" font-family="sans-serif" font-size="17" fill="#ffb1c9" text-anchor="start">days</text>
 <text x="249" y="270" font-family="sans-serif" font-size="18" fill="#f4e4ef" text-anchor="start">Longest streak</text>
 </g>
 <g transform="translate(490 0)">
