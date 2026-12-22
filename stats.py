@@ -52,7 +52,7 @@ def panel(x, y, title, subtitle):
 
 # Curated profile skills, independent of GitHub's language statistics.
 skills = [
-    ('AI & imaging', 'Computational imaging and machine learning', [
+    ('Tech stack', 'AI, scientific computing and imaging', [
         ('Deep learning', 'PyTorch · TensorFlow · U-Net'),
         ('Scientific Python', 'NumPy · SciPy · Matplotlib'),
         ('Image processing', 'scikit-image · Pillow'),
@@ -97,8 +97,11 @@ def render(mobile):
             svg.append(label(x + len(str(value))*24 + 6, y, 'day' if value == 1 else 'days', 17, '#ffb1c9'))
         svg.append(label(x, y + 27, name))
     svg.append('</g>')
-    x, y = (0, 320) if mobile else (490, 0)
-    svg += panel(x, y, 'Primary languages', 'Public non-forks with a detected language')
+    for i, card in enumerate(skills):
+        x, y = (0, 320 * (i + 1)) if mobile else (490 * (1 - i), 320 * i)
+        svg += skill_panel(x, y, *card)
+    x, y = (0, 960) if mobile else (490, 320)
+    svg += panel(x, y, 'Repository languages', 'Public non-forks by primary language')
     total = sum(languages.values())
     offset = 0
     for i, (name, count) in enumerate(rows):
@@ -114,9 +117,6 @@ def render(mobile):
     svg.append(label(116, 199, total, 38, '#fff0ee', 'Georgia,serif', 'middle'))
     svg.append(label(116, 222, 'repos', 16, '#dcbcd1', anchor='middle'))
     svg.append('</g>')
-    for i, card in enumerate(skills):
-        x, y = (0, 640 + 320 * i) if mobile else (490 * i, 320)
-        svg += skill_panel(x, y, *card)
     return '\n'.join(svg + ['</svg>'])
 
 for mobile, filename in [(False, 'sakura-activity.svg'), (True, 'sakura-mobile.svg')]:
