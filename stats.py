@@ -4,19 +4,26 @@ from collections import Counter
 from html import escape
 from pathlib import Path
 
-query = """query {
+query = """query($cursor: String) {
   user(login:"abinai9130") {
-    repositories(first:100, privacy:PUBLIC, ownerAffiliations:OWNER, isFork:false) {
-      totalCount nodes { primaryLanguage { name } }
+    repositories(first:100, after:$cursor, privacy:PUBLIC, ownerAffiliations:OWNER, isFork:false) {
+      pageInfo { hasNextPage endCursor } nodes { primaryLanguage { name } }
     }
     contributionsCollection {
       contributionCalendar { totalContributions weeks { contributionDays { contributionCount } } }
     }
   }
 }"""
-user = json.loads(subprocess.check_output(['gh','api','graphql','-f','query='+query]))['data']['user']
-repos = user['repositories']
-languages = Counter(r['primaryLanguage']['name'] for r in repos['nodes'] if r['primaryLanguage'])
+languages = Counter()
+command = ['gh', 'api', 'graphql', '-f', 'query='+query]
+cursor = []
+while True:
+    user = json.loads(subprocess.check_output(command + cursor))['data']['user']
+    repos = user['repositories']
+    languages.update(r['primaryLanguage']['name'] for r in repos['nodes'] if r['primaryLanguage'])
+    if not repos['pageInfo']['hasNextPage']:
+        break
+    cursor = ['-f', 'cursor=' + repos['pageInfo']['endCursor']]
 calendar = user['contributionsCollection']['contributionCalendar']
 days = [d['contributionCount'] for w in calendar['weeks'] for d in w['contributionDays']]
 current = best = 0
@@ -63,7 +70,7 @@ def render(mobile):
         svg.append(label(x, y + 27, name))
     svg.append('</g>')
     x, y = (0, 320) if mobile else (490, 0)
-    svg += panel(x, y, 'Primary languages', 'Public repositories excluding forks')
+    svg += panel(x, y, 'Primary languages', 'Public non-forks with a detected language')
     total = sum(languages.values())
     offset = 0
     for i, (name, count) in enumerate(rows):

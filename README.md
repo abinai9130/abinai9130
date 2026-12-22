@@ -1,6 +1,9 @@
-![Abinai Natraj • Computational imaging](sakura.svg)
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/abinai9130/abinai9130/main/sakura-compact.svg">
+  <img width="100%" alt="Abinai Natraj • Computational imaging" src="sakura.svg">
+</picture>
 
-I explore how cameras and neural networks can work together to reconstruct images. My current focus is **event-based vision**, where a sensor records changes in brightness instead of capturing a full frame at regular intervals.
+I work on **computational imaging and event-based vision**. I study how neural networks reconstruct images from changes in brightness recorded by event cameras.
 
 ## Featured research · [Neuromorphic Encryption](https://github.com/abinai9130/neuromorphic-encryption)
 
@@ -10,7 +13,7 @@ In my Python implementation, I simulate light scattering to create a grainy patt
 
 The project implements a method published by [Zhu et al. in *Advanced Photonics Nexus* (2024)](https://doi.org/10.1117/1.APN.3.5.056002).
 
-[Explore the code](https://github.com/abinai9130/neuromorphic-encryption) · [View the demo script](https://github.com/abinai9130/neuromorphic-encryption/blob/main/demo.py) · [Browse tests](https://github.com/abinai9130/neuromorphic-encryption/tree/main/tests)
+[Project overview](https://github.com/abinai9130/neuromorphic-encryption) · [Demo script](https://github.com/abinai9130/neuromorphic-encryption/blob/main/demo.py) · [Research audit](https://github.com/abinai9130/neuromorphic-encryption/blob/main/docs/audit.md) · [Tests](https://github.com/abinai9130/neuromorphic-encryption/tree/main/tests)
 
 ---
 
