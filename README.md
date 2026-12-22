@@ -19,7 +19,7 @@ The project implements a method published by [Zhu et al. in *Advanced Photonics 
 
 <picture>
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/abinai9130/abinai9130/output/sakura-mobile.svg">
-  <img width="100%" alt="GitHub activity over the past year and primary languages of public non-fork repositories" src="https://raw.githubusercontent.com/abinai9130/abinai9130/output/sakura-activity.svg">
+  <img width="100%" alt="GitHub activity, repository languages and technical skills including PyTorch, TensorFlow, scientific Python, imaging and web development" src="https://raw.githubusercontent.com/abinai9130/abinai9130/output/sakura-activity.svg">
 </picture>
 
 <picture>

@@ -50,9 +50,37 @@ def panel(x, y, title, subtitle):
         '<use href="#bloom" transform="translate(426 40)"/>'
     ]
 
+# Curated profile skills, independent of GitHub's language statistics.
+skills = [
+    ('AI & imaging', 'Computational imaging and machine learning', [
+        ('Deep learning', 'PyTorch · TensorFlow · U-Net'),
+        ('Scientific Python', 'NumPy · SciPy · Matplotlib'),
+        ('Image processing', 'scikit-image · Pillow'),
+        ('Research', 'Event-based vision · Speckle imaging'),
+    ]),
+    ('Development & tools', 'Languages, interfaces and automation', [
+        ('Languages', 'Python · Java · JavaScript'),
+        ('Web', 'HTML · CSS · Web Storage API'),
+        ('UI libraries', 'Swiper · ScrollReveal'),
+        ('Workflow', 'Git · GitHub Actions · Bash · unittest'),
+    ]),
+]
+
+
+def skill_panel(x, y, title, subtitle, groups):
+    card = panel(x, y, title, subtitle)
+    for i, (category, names) in enumerate(groups):
+        top = 109 + 46 * i
+        card.append(f'<rect x="30" y="{top}" width="3" height="35" rx="1.5" fill="{palette[i]}"/>')
+        card.append(label(46, top + 12, category.upper(), 13, palette[i]))
+        card.append(label(46, top + 34, names, 18))
+    return card + ['</g>']
+
+
 def render(mobile):
-    width, height = (470, 620) if mobile else (960, 300)
+    width, height = (470, 1260) if mobile else (960, 620)
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           '<title>GitHub activity, languages and technical skills</title>',
            '<defs><linearGradient id="plum" x2="1" y2=".7"><stop stop-color="#361f39"/>'
            '<stop offset="1" stop-color="#1c1629"/></linearGradient><g id="bloom" fill="#ffaaca">']
     for angle in range(0, 360, 72):
@@ -85,7 +113,11 @@ def render(mobile):
         svg.append(label(438, baseline, count, 19, color, anchor='end'))
     svg.append(label(116, 199, total, 38, '#fff0ee', 'Georgia,serif', 'middle'))
     svg.append(label(116, 222, 'repos', 16, '#dcbcd1', anchor='middle'))
-    return '\n'.join(svg + ['</g></svg>'])
+    svg.append('</g>')
+    for i, card in enumerate(skills):
+        x, y = (0, 640 + 320 * i) if mobile else (490 * i, 320)
+        svg += skill_panel(x, y, *card)
+    return '\n'.join(svg + ['</svg>'])
 
 for mobile, filename in [(False, 'sakura-activity.svg'), (True, 'sakura-mobile.svg')]:
     Path(filename).write_text(render(mobile))
